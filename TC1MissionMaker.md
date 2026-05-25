@@ -10,6 +10,10 @@ This wiki is under the assumption you know the basics of an XML file, specifical
 ### Defaults
 If any setting has a `Default:` associated with it means you do not have to put the setting at all if the default is what you want.
 
+If you see a .0 associated with a default, it means that setting accepts numbers with decimal places. Example being `10.2`.
+
+If no .0 or .\<any number> is present, the setting does not accept numbers with a decimal place.
+
 ### Coordinates
 XYZ means the setting takes 3 float values separated by commas as xyz (x is the width on the 2d map view, y is the length on the 2d map view, z is the height, goes up and down).
 
@@ -36,7 +40,7 @@ The mission maker offers the following types of missions for creation:
 
 One important thing before deciding to go into making missions is **knowing what to make**. The position grabber offered is rudimentary and it can be cumbersome to have to go re-do checkpoints or position gathering over and over.
 
-<a href="url"><img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/spawnlocation.png" align="left" width="1040" height="450" ></a>
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/spawnlocation.png" align="left" width="1040" height="450" >
 <br clear="left"></br>
 
 > You will learn how to use the tool inside [Position Grabber Info](./MissionMaker-Position-Grabber-Info) but the point is having to switch between the command line and game constantly can get tiring especially if you go in without a plan.
@@ -49,13 +53,13 @@ By knowing exactly what missions you wish to make, the paths these missions will
 
 1. Download the tools [here](../releases) and unzip them. You should see two executables along with an Assets folder.
 
-<a href="url"><img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/tools.png" align="left" width="500" height="130" ></a>
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/tools.png" align="left" width="500" height="130" >
 <br clear="left"></br>
 
 2. Make a folder anywhere. The folder name's will be your mod's internal name. Your mod's internal name should as unique as possible from every other mod. Consider prepending your username before the mod name.
 > Remember this is an internal name, not the name people will see on the front of the mod.
 
-<a href="url"><img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/tools2.png" align="left" width="500" height="140" ></a>
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/tools2.png" align="left" width="500" height="140" >
 <br clear="left"></br>
 
 Now inside the folder you can structure how you want the missions however you wish, the tool will read every .xml file inside any folder. So feel free to make sub-folders, .txt files for notes, etc.
