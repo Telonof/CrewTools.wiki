@@ -55,14 +55,18 @@ By knowing exactly what missions you wish to make, the paths these missions will
 
 <img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/tools.png" align="left" width="500" height="130" >
 <br clear="left"></br>
+&nbsp;
 
 2. Make a folder anywhere. The folder name's will be your mod's internal name. Your mod's internal name should as unique as possible from every other mod. Consider prepending your username before the mod name.
 > Remember this is an internal name, not the name people will see on the front of the mod.
 
 <img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/tools2.png" align="left" width="500" height="140" >
 <br clear="left"></br>
+&nbsp;
 
 Now inside the folder you can structure how you want the missions however you wish, the tool will read every .xml file inside any folder. So feel free to make sub-folders, .txt files for notes, etc.
+
+&nbsp;
 
 3. For every mission you wish to make, make an .xml file named whatever and inside it add a \<root> element.
 Every setting (element) will be located inside the root element like so unless specified in the examples:
