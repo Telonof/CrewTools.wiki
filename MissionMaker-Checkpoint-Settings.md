@@ -17,7 +17,7 @@ Aside from `offroadRacingLine`, each setting will be located inside a \<checkpoi
 </root>
 ```
 
-Each checkpoint also reads a \<position>, \<yaw>, \<pitch>, and\<roll> setting. It is recommended to keep pitch and roll 0. For more information on these, read the [movie setting](./MissionMaker-Global-Settings#movie).
+Each checkpoint also reads a \<position>, \<yaw>, \<pitch>, and \<roll> setting. It is recommended to keep pitch and roll 0. For more information on these, read the [movie setting](./MissionMaker-Global-Settings#movie).
 
 > [!IMPORTANT]
 >  When making lapped races, put the finish line as the first checkpoint. This is because the game hides the first checkpoint until you complete one lap and treats the 2nd checkpoint as the first one.
@@ -88,11 +88,11 @@ By neglecting to put checkpoints relatively close to each other, you may find bo
 
 This is not an issue if you put regular checkpoints very close to each other, but if you wish to space out your checkpoints, putting invisible checkpoints in-between will guide the racing line exactly how you wish the race to go.
 
-The game will normally pick the shortest path to the next checkpoint, so you may encounter cases where the racing line encourages you and the bots to go in a completely different direction you hoped it would go.
+The game will normally pick the shortest path to the next checkpoint, so you may encounter cases where the racing line encourages you and the bots to go in a completely different direction you hoped it would go if no invisible checkpoints are placed.
 
-Invisible checkpoint are also useful for when the player (and bots) use back-on-track. Without invisible checkpoints, the game may put you back at a previous checkpoint you cleared which could be kilometers away, with invisible ones set it'll choose those checkpoints instead.
+Invisible checkpoints are also useful for when the player (and bots) use back-on-track. Without invisible checkpoints, the game may put you back at a previous checkpoint you cleared which could be kilometers away. With invisible ones set it'll choose those checkpoints instead.
 
-They also are used to calculate positioning in races, if you choose to have checkpoints very spaced out, you may find the racer list not updating your positions correctly as they only calculate in distance of any kind of checkpoint.
+They also are used to calculate positioning in races. If you choose to have checkpoints very spaced out, you may find the racer list not updating your positions correctly as they only calculate when racers are in distance of any kind of checkpoint.
 
 ### Time Trials
 In time trials, invisible checkpoints have the same benefit as back on tracks and racing lines, but they can also be useful as replacements to regular checkpoints.
