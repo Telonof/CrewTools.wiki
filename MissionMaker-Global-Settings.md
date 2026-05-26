@@ -176,9 +176,9 @@ First, make a movie element. Then, inside it add the following:
 
 \<position> (REQUIRED, no default) - The location the camera should be in. Takes an XYZ value.
 
-\<yaw> (Default: 0) - The angle of the camera from left to right, takes a float value.
+\<yaw> (Default: 0) - The angle of the camera from left to right.
 
-\<pitch> (Default: 0.0) - The angle of the camera from up to down, takes a float value.
+\<pitch> (Default: 0.0) - The angle of the camera from up to down.
 
 \<roll> (Default: 0.0) - The rotation of the camera itself. Ex: turning your head 90 degrees on it's side.
 
