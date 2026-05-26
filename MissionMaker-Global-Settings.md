@@ -234,7 +234,7 @@ Takes an XYZ value.
 **Example:** `<spawnPosition>6505.5425,56727.758,151.5016</spawnPosition>`
 
 ## spawnYaw
-### (Default: 0.0)
+### (Default: 0)
 
 > [!NOTE]
 > This should be setup for you via the position grabber.
