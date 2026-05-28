@@ -28,6 +28,17 @@ Sets the amount of wanted stars the player has at the start if police triggers a
 
 **Example:** `<stars>3</stars>`
 
+## gang
+### (Default: false)
+
+If set to true, the cop cars that spawn on trigger and any police visuals will change that to be of enemy members.
+
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/escape/gang.png" align="left" width="250" height="300" >
+<br clear="left"></br>
+&nbsp;
+
+**Example:** `<gang>true</gang>`
+
 ## arrestConditions
 ### (Default: Default conditions from escape missions)
 
