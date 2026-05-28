@@ -55,6 +55,26 @@ Sets the amount of wanted stars the player has at the start if police triggers a
 
 **Example:** `<stars>3</stars>`
 
+## gang
+### (Default: false)
+
+If set to true, the cop cars that spawn on trigger and any police visuals will change that to be of enemy members.
+
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/escape/gang.png" align="left" width="250" height="300" >
+<br clear="left"></br>
+&nbsp;
+
+**Example:** `<gang>true</gang>`
+
+## policeSpawnParams
+### (Default: default parameters)
+
+This setting lets you set an entity regarding percentages on how the police cars will spawn and where along with behavior.
+
+**Example:** `<policeSpawnParams>CE17D20300000000</policeSpawnParams>`
+
+For more information, consider checking reference id `832B9A0300000000` within `archetypes.entities.bin` inside the game.
+
 ## arrestConditions
 ### (Default: Default conditions from escape missions)
 
