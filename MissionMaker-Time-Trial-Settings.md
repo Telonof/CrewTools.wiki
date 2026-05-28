@@ -28,6 +28,16 @@ Sets the amount of wanted stars the player has at the start if police triggers a
 
 **Example:** `<stars>3</stars>`
 
+## initCopCount
+### (Default: 1)
+
+Sets the amount of police that spawn near the player on trigger.
+
+> [!NOTE]
+> Police will still spawn on occasion as the mission progresses no matter the number.
+
+**Example:** `<initCopCount>4</initCopCount>`
+
 ## gang
 ### (Default: false)
 
