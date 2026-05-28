@@ -8,7 +8,7 @@ Sets the amount of wanted stars the player has at the start.
 **Example:** `<stars>3</stars>`
 
 ## initCopCount
-### (Default: 0)
+### (Default: 1)
 
 Sets the amount of police that spawn near the player at the beginning of the mission.
 
