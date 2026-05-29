@@ -8,7 +8,7 @@ The first thing you want to do when making missions is to grab every position yo
 > Due to the nature of this program, it is recommend you run the game in windowed mode as you'll need to switch to it to use it's command line. Potentially one day someone will make a better system for the grabber, preferably one that does not even require the game to be launched at all.
 
 From here, click any key with the command line in focus to hook into the game's memory. After which you'll be given a few options:
-<a href="url"><img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/checkpoint1.png" align="left" width="1040" height="470" ></a>
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/checkpoint1.png" align="left" width="1040" height="470" >
 <br clear="left"></br>
 
 > [!IMPORTANT]
@@ -40,7 +40,7 @@ Pressing `5` will set the location of where the movie will be located along with
 > [!IMPORTANT]
 > Set this location to be close to the actual spawnpoint, setting this far away may cause the mission to softlock on load!
 
-<a href="url"><img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/movie.png" align="left" width="1040" height="470" ></a>
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/movie.png" align="left" width="1040" height="470" >
 <br clear="left"></br>
 
 ### 6: Prop
