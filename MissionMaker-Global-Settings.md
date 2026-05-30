@@ -331,6 +331,16 @@ Takes the time of day in freedrive and sets it for the mission.
 
 **Example:** `<freedriveTime>true</freedriveTime>`
 
+## weather
+### (Default: Regional weather based on location)
+
+With an entity, sets the weather that the mission will use.
+
+> [!WARNING]
+> Setting a weather will alter it in that region potentially making the region look incorrect.
+
+**Example:** `<weather>6B32930700000000</weather>`
+
 ## minimumLevel
 ### (Default: 1)
 
