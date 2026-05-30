@@ -337,7 +337,7 @@ Takes the time of day in freedrive and sets it for the mission.
 With an entity, sets the weather that the mission will use.
 
 > [!WARNING]
-> Setting a weather will alter it in that region potentially making the region look incorrect.
+> Setting a weather will potentially make the region the mission is in look incorrect due to the override.
 
 **Example:** `<weather>6B32930700000000</weather>`
 
