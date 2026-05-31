@@ -3,16 +3,9 @@
 ## instantStart
 ### (Default: false)
 
-Setting this to true instant starts the race after any movie cutscene, this overrides any [ttog](./MissionMaker-Global-Settings#ttog) set.
+Setting this to true instant starts the race after any movie cutscene, this overrides any [ttog](../MissionMaker-Global-Settings#ttog) set.
 
 **Example:** `<instantStart>false</instantStart>`
-
-## startFirst
-### (Default: false)
-
-Setting this to true will put your car at the front of the pack instead of the end.
-
-**Example:** `<startFirst>false</startFirst>`
 
 ## fakeBotLevel
 ### (Default: false)
@@ -47,6 +40,33 @@ Setting this above 1 lets the player finish in positions other than 1st. 3 will 
 Using an entity, sets the behavior regarding bot's catchup mechanic.
 
 **Example:** `<catchupArchetype>50B3940700000000</catchupArchetype>`
+
+## startingGrid
+### (Default: Default starting grid parameters)
+
+This setting lets you set sub-settings regarding how the startingGrid will work with you and the bots.
+
+> [!IMPORTANT]
+> Some [ttog's](../MissionMaker-Global-Settings#ttog) will override some, or all settings within this element. To guarantee these settings are used, consider using ttog's which involve less camera animations and therefore less player and bot placements.
+
+
+First, make a startingGrid element, then add the following sub-settings to customize it:
+
+- \<startFirst> (Default: false): Sets the player to be at the front instead of the back.
+- \<lengthSpacing> (Default: 8.0): Sets the distance between cars in front and at the back of them.
+- \<widthSpacing> (Default: 10.0): Sets the distance between cars side-by-side.
+- \<botWaitTime> (Default: 6.0): Sets the amount of time bots will wait to go and checkpoints to spawn. If set higher than the ttog's length, bots will be frozen while the player can move. If set less than the ttog's length, bots will move before the player is allowed to. **Most ttog's override this**.
+- \<maxCarColumns> (Default: 2): Sets the maximum amount of columns that can be formed by the cars on the grid.
+
+**Example:**
+```xml
+<root>
+	<startingGrid>
+		<startFirst>true</startFirst>
+		<widthSpacing>8.5</widthSpacing>
+	</startingGrid>
+</root>
+```
 
 ## stars 
 ### (Default: 1)
@@ -90,7 +110,7 @@ For more information, consider checking reference id `832B9A0300000000` within `
 
 This setting sets custom parameters for arrest conditions if police triggers are set.
 
-For information on it's parameters, see the [escape mission's settings](./MissionMaker-Escape-Settings#arrestConditions).
+For information on it's parameters, see the [escape mission's settings](../MissionMaker-Escape-Settings#arrestConditions).
 
 ## policeStartTrigger
 ### (Default: none)
@@ -166,7 +186,7 @@ This references an entity tied to a vehicle and is the car the bot will drive.
 > A list of preset car entities are provided via `PRESET - vehicles.txt` inside the Assets folder of this tool.
 
 > [!IMPORTANT]
->  Some cars may travel at traffic speeds due to either the [missionType issue on faction races](./MissionMaker-Global-Settings#vehiclerestrict) or the car having not been equipped with AI data. AI data is possible to equip, but is far more complicated and beyond the scope of this wiki.
+>  Some cars may travel at traffic speeds due to either the [missionType issue on faction races](../MissionMaker-Global-Settings#vehiclerestrict) or the car having not been equipped with AI data. AI data is possible to equip, but is far more complicated and beyond the scope of this wiki.
 
 **Example:**
 ```xml
