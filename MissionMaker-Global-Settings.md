@@ -346,6 +346,9 @@ With an entity, sets the weather that the mission will use.
 
 Sets the minimum level required for the mission to unlock.
 
+> [!WARNING]
+> Due to a game bug, missions only detect if the player is up to level 50. Any minimumLevel set above that will incorrectly state the player does not meet the required level even if they do.
+
 **Example:** `<minimumLevel>1</minimumLevel>`
 
 ## missionLevel
@@ -489,7 +492,7 @@ For each prop, there is a position setting, a yaw, pitch, and roll setting. For 
 Finally, there is an `object` setting which contains an entity referencing the object that should spawn. 
 
 > [!NOTE]
-> For examples of valid objects, head into `PRESET - vehicles.txt` inside the Assets folder of this program, each entity there can be used as a prop.
+> For examples of valid objects, head into `PRESET - vehicles.txt` inside the Assets folder of this program, each vehicle there can be used as a prop. <br> `PRESET - props.txt` inside the Assets folder also contains a handful of props.
 
 **Example:**
 
@@ -579,3 +582,10 @@ Upgrade parts will apply to whatever car entered the mission originally.
 > A list of preset car entities are provided via `PRESET - vehicles.txt` found within the Assets folder of this tool.
 
 **Example:** `<loanCar>0774870700000000</loanCar>`
+
+## gridSpacing
+### (Default: 10.0)
+
+Sets the distance between the cars on the starting grid side by side.
+
+**Example:** `<gridSpacing>0774870700000000</gridSpacing>`
