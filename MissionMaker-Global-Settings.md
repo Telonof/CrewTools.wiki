@@ -582,10 +582,3 @@ Upgrade parts will apply to whatever car entered the mission originally.
 > A list of preset car entities are provided via `PRESET - vehicles.txt` found within the Assets folder of this tool.
 
 **Example:** `<loanCar>0774870700000000</loanCar>`
-
-## gridSpacing
-### (Default: 10.0)
-
-Sets the distance between the cars on the starting grid side by side.
-
-**Example:** `<gridSpacing>5.4</gridSpacing>`
