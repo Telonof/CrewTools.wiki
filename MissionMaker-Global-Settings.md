@@ -588,4 +588,4 @@ Upgrade parts will apply to whatever car entered the mission originally.
 
 Sets the distance between the cars on the starting grid side by side.
 
-**Example:** `<gridSpacing>0774870700000000</gridSpacing>`
+**Example:** `<gridSpacing>5.4</gridSpacing>`
