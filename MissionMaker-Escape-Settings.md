@@ -37,6 +37,42 @@ This setting lets you set an entity regarding percentages on how police cars wil
 
 For more information, consider checking reference id `832B9A0300000000` within `archetypes.entities.bin` inside the game.
 
+## policeBehavior
+### (Default: BAD1000300000000)
+
+This setting lets you override the police's behavior with an entity.
+
+> [!NOTE]
+> A list of preset behaviors are provided via `PRESET - aibehaviors.txt` inside the Assets folder of this tool.
+
+**Example:** `<policeBehavior>98FF0F0300000000</policeBehavior>`
+
+## policeCars
+### (Default: Default police/gang cars)
+
+Using entities, the cars police/gang members drive can be altered depending on category.
+
+> [!NOTE]
+> A list of vehicle entities are provided via `PRESET - vehicles.txt` and `PRESET - traffic vehicles.txt` found inside the Assets folder of this tool.
+
+First, make a \<policeCars> element, then add any of following sub-settings along with an entity to set that category's car.
+
+(Default for each: Depending on either police or gang).
+- \<normal>
+- \<fast>
+- \<superFast>
+- \<offroad>
+
+**Example:**
+```xml
+<root>
+	<policeCars>
+		<normal>ADA68D0700000000</normal>
+		<offroad>ADA68D0700000000</offroad>
+	</policeCars>
+</root>
+```
+
 ## arrestConditions
 
 ### (Default: Default arrest conditions, 30km maxSpeedForArrest, 2.5 second arrest timer, 12.5 distanceForArrest)
