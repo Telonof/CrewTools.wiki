@@ -40,7 +40,7 @@ The mission maker offers the following types of missions for creation:
 
 One important thing before deciding to go into making missions is **knowing what to make**. The position grabber offered is rudimentary and it can be cumbersome to have to go re-do checkpoints or position gathering over and over.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/spawnlocation.png" align="left" width="1040" height="445" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/spawnlocation.png" align="left" width="1040" height="430" >
 <br clear="left"></br>
 
 > You will learn how to use the tool inside [Position Grabber Info](./MissionMaker-Position-Grabber-Info) but the point is having to switch between the command line and game constantly can get tiring especially if you go in without a plan.
