@@ -52,11 +52,14 @@ Pressing `7` will place down a generic point for uses such as crates, police spa
 > [!IMPORTANT]
 > Crates will not function if placed extremely close to the spawnpoint. Ensure crate positions are little further away from the spawnpoint.
 
-### 8: Delete last placed checkpoint
-Pressing `8` will remove the last checkpoint you placed down if you wish to re-do it (perhaps your camera was facing the wrong way).
+### 8: Generic Movie Point
+Pressing `8` will place down a generic point for uses such as crates, police spawns, and takedown entity locations. With this setting using your camera's location rather than car's location.
 
-### 9: Exit & Write
-Pressing `9` will close the application and make an XML file under `out.xml`.
+### 9: Delete last placed checkpoint
+Pressing `9` will remove the last checkpoint you placed down if you wish to re-do it (perhaps your camera was facing the wrong way).
+
+### 0: Exit & Write
+Pressing `0` will close the application and make an XML file under `out.xml`.
 
 **Example:**
 ```xml
@@ -90,7 +93,7 @@ Assuming you already planned your routes, drive along, head to the places you wa
 Once you exit, your out.xml should have most position data setup for you. From here, it's best you copy this information to a temporary file as you move on to the actual mission settings.
 
 > [!WARNING]
-> Pressing `9` on the next usage of this program will backup your original `out.xml` into `out-backup.xml` for accidental presses. But pressing it a 3rd time will **overwrite** your backup with the previous version of `out.xml`. So make sure your information is safe in another file before attempting to setup new location data.
+> Pressing `0` on the next usage of this program will backup your original `out.xml` into `out-backup.xml` for accidental presses. But pressing it a 3rd time will **overwrite** your backup with the previous version of `out.xml`. So make sure your information is safe in another file before attempting to setup new location data.
 
 ## Technical Info
 > Feel free to skip this section if you do not care about the position grabber's inner workings.
