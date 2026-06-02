@@ -579,6 +579,6 @@ The car does not travel between chained missions unless the loan car setting is 
 Upgrade parts will apply to whatever car entered the mission originally.
 
 > [!NOTE]
-> A list of preset car entities are provided via `PRESET - vehicles.txt` found within the Assets folder of this tool.
+> A list of preset car entities are provided via `PRESET - vehicles.txt` and `PRESET - traffic vehicles.txt` found within the Assets folder of this tool.
 
 **Example:** `<loanCar>0774870700000000</loanCar>`
