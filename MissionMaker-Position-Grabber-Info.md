@@ -7,12 +7,13 @@ The first thing you want to do when making missions is to grab every position yo
 > [!NOTE]
 > Due to the nature of this program, it is recommend you run the game in windowed mode as you'll need to switch to it to use it's command line. Potentially one day someone will make a better system for the grabber, preferably one that does not even require the game to be launched at all.
 
-From here, click any key with the command line in focus to hook into the game's memory. After which you'll be given a few options:
+
+From here, open up `TC1PositionGrabber`, then click any key with the command line in focus to hook into the game's memory. After which you'll be given a few options:
 <img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/checkpoint1.png" align="left" width="1040" height="440" >
 <br clear="left"></br>
 
 > [!IMPORTANT]
-> You won't see your checkpoint placements in-game, this is a command-line application.
+> You won't see your checkpoint placements in-game, this is a command-line application.<br> If you're getting an "Access Denied" error, consider running the position grabber application with administrator privileges.
 
 Everything **but** movie position will be based your **car's** location and your **camera's** yaw pitch and roll.
 - Yaw = left right
