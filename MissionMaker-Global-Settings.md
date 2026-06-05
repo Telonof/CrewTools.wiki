@@ -19,7 +19,7 @@ Because it is not a name players will naturally see, it is advised to make this 
 
 The name of the mission people will see when playing it.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/internal-name.png" align="left" width="300" height="60" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/internal-name.png" align="left" width="350">
 <br clear="left"></br>
 
 > If none is provided it uses your internal name.
@@ -31,7 +31,7 @@ The name of the mission people will see when playing it.
 
 Set's a description seen on a separate tab of the mission.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/description.png" align="left" width="300" height="100" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/description.png" align="left" width="350" >
 <br clear="left"></br>
 
 **Example:** `<description>Take part in this quick race in Detroit.</description>`
@@ -65,7 +65,7 @@ Valid options are:
 
 - chained_story (the only difference between this and story is the icon on the map.)
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/chained_story.png" align="left" width="90" height="75" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/chained_story.png" align="left" width="90" >
 <br clear="left"></br>
 
 - faction
@@ -79,7 +79,7 @@ Valid options are:
 
 Sets the duration on the HUD for faction missions.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/duration.png" align="left" width="600" height="60" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/duration.png" align="left" width="500" >
 <br clear="left"></br>
 
 Each option has a default [reward](#reward) associated with it, but only short, medium, long will show any difference in the HUD.
@@ -166,7 +166,7 @@ Valid options are:
 > This should be setup for you via the position grabber.
 
 The movie is an element that shows a certain camera angle and the mission switching to the time of day set.
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/completemission2.png" align="left" width="600" height="360" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/completemission2.png" align="left" width="650" >
 <br clear="left"></br>
 
 > [!IMPORTANT]
@@ -214,7 +214,7 @@ Setting a path to a .bac file will let you set the motion of the movie, not putt
 
 Sets the location of your mission on the map.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/chained_story.png" align="left" width="90" height="75" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/chained_story.png" align="left" width="90" >
 <br clear="left"></br>
 
 Takes an XYZ value.
@@ -248,7 +248,7 @@ Sets the rotation of your spawn position.
 
 This sets a custom message to show up in the top left of the movie if one is set. 
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/premissionblurb.png" align="left" width="600" height="360" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/premissionblurb.png" align="left" width="650" >
 <br clear="left"></br>
 
 **Example:** `<preMissionBlurb>WIN THE RACE</preMissionBlurb>`
@@ -258,7 +258,7 @@ This sets a custom message to show up in the top left of the movie if one is set
 
 Sets a custom message at the top left of the screen during the mission. 
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/objective-reminder.png" align="left" width="400" height="350" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/objective-reminder.png" align="left" width="360" >
 <br clear="left"></br>
 
 **Example:** `<objectiveReminder>REMAIN IN FIRST</objectiveReminder>`
@@ -268,7 +268,7 @@ Sets a custom message at the top left of the screen during the mission.
 
 Sets a custom message for the location if a movie is present.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/hud-location.png" align="left" width="600" height="360" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/hud-location.png" align="left" width="650" >
 <br clear="left"></br>
 
 **Example:** `<hudLocation>NOWHERE</hudLocation>`
@@ -404,14 +404,14 @@ Setting this to any mission's internal name will chain the mission, making whate
 
 Sets an optional image beside the description. 
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/hud-image.png" align="left" width="200" height="100" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/hud-image.png" align="left" width="300" >
 <br clear="left"></br>
 
 To have this setup, convert a 1:1 image into a DXT5 DDS image and name it anything (example uses logo.dds).
 
 Once converted into a DDS image, place it inside the root of your mission folder (do not place it into sub-folders).
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/logo-dds.png" align="left" width="550" height="60" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/logo-dds.png" align="left" width="550" >
 <br clear="left"></br>
 
 Then, add `<hudImage> <name of file.dds> </hudImage>` to your mission.
@@ -423,7 +423,7 @@ Then, add `<hudImage> <name of file.dds> </hudImage>` to your mission.
 
 hudInfo let's you set the layout of the mission level and forced difficulty of the mission.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/hud-info-veryhard.png" align="left" width="300" height="60" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/hud-info-veryhard.png" align="left" width="350" >
 <br clear="left"></br>
 
 > Example of `veryhard`
@@ -469,7 +469,7 @@ By setting an entity referencing music, you can have custom music playing throug
 
 Props are objects that can be placed anywhere within the mission that are not baked into the world.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/prop.png" align="left" width="450" height="250" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/prop.png" align="left" width="550" >
 <br clear="left"></br>
 
 To start: Make a \<props> element, then a \<prop> element inside it for each prop you want.
@@ -558,7 +558,7 @@ Setting this will set the rate of traffic with a float.
 
 Three two one go's, or what will be abbreviated as ttog's, are entities that set the cutscene you see putting the cars into position along with a countdown starting the race.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/ttog.png" align="left" width="450" height="250" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/ttog.png" align="left" width="550" >
 <br clear="left"></br>
 
 > [!NOTE]
