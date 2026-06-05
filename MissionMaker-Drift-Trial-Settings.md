@@ -19,7 +19,7 @@ Sets the amount of time a player has to accumulate points by drifting.
 
 Sets the amount of time in seconds a player has to select their car.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/time-attack/car-select.png" align="left" width="400" height="300" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/time-attack/car-select.png" align="left" width="400" >
 <br clear="left"></br>
 
 **Example:** `<carSelectTime>0</carSelectTime>`
