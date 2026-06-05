@@ -22,7 +22,7 @@ Sets the amount of police that spawn near the player at the beginning of the mis
 
 If set to true, the cop cars spawned and any visuals will change that to be of enemy members.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/escape/gang.png" align="left" width="250" height="300" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/escape/gang.png" align="left" width="300" >
 <br clear="left"></br>
 &nbsp;
 
