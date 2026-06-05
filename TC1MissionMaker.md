@@ -40,7 +40,7 @@ The mission maker offers the following types of missions for creation:
 
 One important thing before deciding to go into making missions is **knowing what to make**. The position grabber offered is rudimentary and it can be cumbersome to have to go re-do checkpoints or position gathering over and over.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/spawnlocation.png" align="left" width="1040" height="430" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/spawnlocation.png" width="1000px" >
 <br clear="left"></br>
 
 > You will learn how to use the tool inside [Position Grabber Info](./MissionMaker-Position-Grabber-Info) but the point is having to switch between the command line and game constantly can get tiring especially if you go in without a plan.
@@ -53,14 +53,14 @@ By knowing exactly what missions you wish to make, the paths these missions will
 
 1. Download the tools [here](../releases) and unzip them. You should see two executables along with an Assets folder.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/tools.png" align="left" width="500" height="130" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/tools.png" align="left" width="500" >
 <br clear="left"></br>
 &nbsp;
 
 2. Make a folder anywhere. The folder name's will be your mod's internal name. Your mod's internal name should as unique as possible from every other mod. Consider prepending your username before the mod name.
 > Remember this is an internal name, not the name people will see on the front of the mod.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/tools2.png" align="left" width="500" height="140" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/mws-wiki/mission-maker/tools2.png" align="left" width="500" >
 <br clear="left"></br>
 &nbsp;
 
