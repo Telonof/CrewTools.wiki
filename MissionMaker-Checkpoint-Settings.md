@@ -27,7 +27,7 @@ Each checkpoint also reads a \<position>, \<yaw>, \<pitch>, and \<roll> setting.
 
 Setting this to true will change the racing line to favor shortest distances even between roads, much like how a raid mission will treat it's racing line. Keeping this false will favor roads.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/checkpoint/racing-line.png" align="left" width="500" height="300" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/checkpoint/racing-line.png" align="left" width="500" >
 <br clear="left"></br>
 
 > Left side shows racing line set to false, right side shows true, notice it aims for the invisible checkpoint instead of the next checkpoint.
@@ -81,7 +81,7 @@ In races, these serve as the checkpoints you don't see or have to clear, but gui
 
 By neglecting to put checkpoints relatively close to each other, you may find bots simply teleporting to the next non-invisible checkpoint. 
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/checkpoint/teleport.png" align="left" width="700" height="500" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/checkpoint/teleport.png" align="left" width="650" >
 <br clear="left"></br>
 
 > Mission just started and the bots immediately teleported.
