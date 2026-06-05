@@ -12,7 +12,7 @@ Sets the amount of time a player has to complete the mission in seconds.
 
 This sets how many crates are required by the player to break in order to finish the mission.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/collect/crates-required.png" align="left" width="820" height="500" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/collect/crates-required.png" align="left" width="820" >
 <br clear="left"></br>
 &nbsp;
 
