@@ -12,7 +12,7 @@ Setting this to true instant starts the race after any movie cutscene, this over
 
 Sets the amount of times a player will do runs on the drag trial.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/drag-trial/runs.png" align="left" width="600" height="200" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/drag-trial/runs.png" align="left" width="600" >
 <br clear="left"></br>
 &nbsp;
 
@@ -26,7 +26,7 @@ Sets the amount of times a player will do runs on the drag trial.
 
 Sets the amount of time in seconds a player has to select their car.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/time-attack/car-select.png" align="left" width="400" height="300" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/time-attack/car-select.png" align="left" width="400" >
 <br clear="left"></br>
 
 **Example:** `<carSelectTime>0</carSelectTime>`
