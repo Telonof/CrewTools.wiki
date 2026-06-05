@@ -20,7 +20,7 @@ Aside from `offroadRacingLine`, each setting will be located inside a \<checkpoi
 Each checkpoint also reads a \<position>, \<yaw>, \<pitch>, and \<roll> setting. It is recommended to keep pitch and roll 0. For more information on these, read the [movie setting](./MissionMaker-Global-Settings#movie).
 
 > [!IMPORTANT]
->  When making lapped races, put the finish line as the first checkpoint. This is because the game hides the first checkpoint until you complete one lap and treats the 2nd checkpoint as the first one.
+>  When making lapped races, put the finish line as the first checkpoint. This is because the game hides the first checkpoint until you complete one lap and treats the 2nd checkpoint as the first one.<br>When setting the finish line, make sure it is either ahead or before the starting grid to avoid bots from getting confused on spawn.
 
 ## offroadRacingLine
 ### (Default: false)
