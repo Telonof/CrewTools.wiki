@@ -15,7 +15,7 @@ Setting this to true instant starts the race after any movie cutscene, this over
 
 This setting lets you set the vehicle level the bots will be driving, this is merely for display only and does not affect the actual driving of the bots.
 
-<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/race/fake-bot-level.png" align="left" width="400" height="350" >
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/race/fake-bot-level.png" align="left" width="350" >
 <br clear="left"></br>
 &nbsp;
 
