@@ -101,7 +101,7 @@ Once you exit, your out.xml should have most position data setup for you. From h
 
 The car's positional data is grabbed by pattern matching `SvcScenaricUtils` within the program's static memory addresses and going back 112 bytes to grab 12 bytes. Split into 3, these are float32's that are the xyz coords.
 
-The camera's data is grabbed by pattern matching `SvcCamera` specifically skipping an instance where bytes 0x60 and 0xF8 are 24 bytes ahead of the string.
+The camera's data is grabbed by pattern matching `SvcCamera` specifically matching an isolated instance of it away from similar Svc strings. If SvcCamera is found, skip the instance where `Svc` is either 80 bytes behind or in front of SvcCamera.
 
 For `position` we grab 12 bytes 760 bytes away from the first letter in `SvcCamera`. There is 3 float32's within the 12 bytes which represent xyz coords.
 
