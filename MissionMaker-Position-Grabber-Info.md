@@ -29,6 +29,9 @@ Pressing `1` will place a checkpoint at the current location facing the way your
 ### 2: Invisible Checkpoint
 Pressing `2` will place down an invisible checkpoint at the current location facing the way your camera is facing.
 
+>[!IMPORTANT]
+Invisible checkpoints are **very important** when making a race against bots and is recommended you place a bunch in between checkpoints.<br>For more information, check [this page](./MissionMaker-Checkpoint-Settings#invisible).
+
 ### 3: Spawnpoint
 Pressing `3` will set down the location the car will appear when the mission starts.
 
