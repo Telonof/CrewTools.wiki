@@ -32,11 +32,8 @@ Sets the amount of time in seconds a player has to select their car.
 **Example:** `<carSelectTime>0</carSelectTime>`
 
 ## disableCarSelectScreen
-### (Default: unset, false)
+### (Default: false)
 
 Setting this to true will turn off the car selection screen shown in the image above.
-
-> [!NOTE]
-> If manually set to false any loan car setting will be ignored.
 
 **Example:** `<disableCarSelectScreen>true</disableCarSelectScreen>`
