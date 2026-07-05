@@ -1,5 +1,8 @@
 # A To B Settings
 
+> [!IMPORTANT]
+> This is considered a police mission. As such, every setting **aside from** `policeBehavior`, `policeSpawnParams`, and `superFast` in `policeCars` can be applied from [Escape Settings](./MissionMaker-Escape-Settings).<br>Do read that page for more settings regarding police customization inside A to B missions.
+
 ## time 
 ### (Default: 0.0, no timer)
 
@@ -10,12 +13,23 @@ Sets the amount of time a player has to finish the mission in seconds.
 ## health 
 ### (Default: false)
 
-Setting this to true will enable a health bar which lowers the more the player's car bumps into things.
+Setting this to true will visually show the health bar and fail the mission if the player hits 0.
 
 **Example:** `<health>true</health>`
 
-## damageRatio
-### (Default: 0.5)
-This sets the damage multiplier each time the player hits an object. The higher the number the more damage collisions deal.
+## policeStartTrigger
+### (Default: none)
 
-**Example:** `<damageRatio>0.7</damageRatio>` (can go over 1)
+This setting sets an invisible trigger that when entered and exited by a player, police will show up.
+
+For information on it's parameters, see the [race example of this setting](./MissionMaker-Race-Settings#policeStartTrigger).
+
+## policeStopTrigger
+### (Default: none)
+
+This setting sets an invisible trigger that when entered and exited by a player, police will give up their chase on the player.
+
+> [!NOTE]
+> If policeStartTrigger is set, this can still remain optional if you wish the police to pursue the entire mission.
+
+For information on it's parameters, see the [race example of this setting](./MissionMaker-Race-Settings#policeStopTrigger).
