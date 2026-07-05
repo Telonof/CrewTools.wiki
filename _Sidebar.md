@@ -12,3 +12,5 @@
     * [Escape Settings](./MissionMaker-Escape-Settings)
     * [Drift Trial Settings](./MissionMaker-Drift-Trial-Settings)
     * [Drag Trial Settings](./MissionMaker-Drag-Trial-Settings)
+    * [Monster Settings](./MissionMaker-Monster-Settings)
+    * [Stunt Race Settings](./MissionMaker-Stunt-Race-Settings)
