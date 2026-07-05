@@ -14,6 +14,16 @@ Sets the speed of the player's car in kilometers when beginning the mission. (Al
 
 **Example:** `<playerSpawnSpeed>60</playerSpawnSpeed>`
 
+## catchupArchetype
+### (Default: Attempts to stay in front of you for long durations.)
+
+Using an entity, sets the behavior regarding bot's catchup mechanic.
+
+> [!NOTE]
+> A handful of catchup entities are provided via `PRESET - catchups.txt` found within the Assets folder of this tool.
+
+**Example:** `<catchupArchetype>50B3940700000000</catchupArchetype>`
+
 ## botInfo
 ### (No default)
 
