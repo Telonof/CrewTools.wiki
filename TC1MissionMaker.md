@@ -35,6 +35,8 @@ The mission maker offers the following types of missions for creation:
 - Takedown (Player must take down a car following an invisible checkpoint path before the timer runs out).
 - Drift Trial (Within a set amount of time, players have to rack up points by drifting, multipliers are given the longer they can hold a drift).
 - Drag Trial (With a set amount of attempts, players have to get the fastest time possible through the means of gear shifting properly).
+- Stunt Race (Either lapped or unlapped, the player must get through the checkpoints while performing jumps and/or wheelies to score the highest they can).
+- Monster (The player has to attempt to get the highest amount of points possible by smashing into various point boards, points are also awarded for jumps and tricks).
 
 ## Setup
 
@@ -77,4 +79,8 @@ Every setting (element) will be located inside the root element like so unless s
 </root>
 ```
 
-Once ready, head over to [Position Grabber Info](./MissionMaker-Position-Grabber-Info) to capture positional data, then after head to global settings and any mission specific settings to create your mission. Use the navigation sidebar on the right of this wiki to head to these settings pages. It is recommend you start with [Global Settings](./MissionMaker-Global-Settings).
+4. Head over to [Position Grabber Info](./MissionMaker-Position-Grabber-Info) to capture positional data, then after head to global settings and any mission specific settings to create your mission. Use the navigation sidebar on the right of this wiki to head to these settings pages. It is recommend you start with [Global Settings](./MissionMaker-Global-Settings).
+
+5. Once all your missions are complete, drag and drop the main folder onto the `TC1MissionMaker` executable. Alternatively open up a terminal and manually put the folder as a argument for the executable. If you are in the terminal and wish to automatically add optional xml's to the mod (such as custom bot configurations), add an additional argument pointing to a folder with those files.
+
+6. Load the generated zip file into [PitCrew](https://modworkshop.net/mod/52455) and press compile. If no zip file is found, check the logs found within `log.txt`
