@@ -1,12 +1,16 @@
 # Checkpoint Settings
 Checkpoints are used in every mission type but collect, escape and drift trials.
 
-Aside from `offroadRacingLine`, each setting will be located inside a \<checkpoint> element. Each checkpoint is inside a \<checkpoints> element, and the order you put the checkpoints in is the order they will appear in-game.
+Most settings will be located inside a \<checkpoint> element. Each checkpoint is inside a \<checkpoints> element, and the order you put the checkpoints in is the order they will appear in-game.
 
 **Example:**
 ```xml
 <root>
 	<offroadRacingLine>true</offroadRacingLine>
+	<hideRacingLine>false</hideRacingLine>
+	<respectWay>true</respectWay>
+	<useDirtRoad>false</useDirtRoad>
+	<useShortcut>true</useShortcut>
 	<checkpoints>
 		<checkpoint>
 			<!-- settings will go here -->
@@ -19,13 +23,29 @@ Aside from `offroadRacingLine`, each setting will be located inside a \<checkpoi
 
 Each checkpoint also reads a \<position>, \<yaw>, \<pitch>, and \<roll> setting. It is recommended to keep pitch and roll 0. For more information on these, read the [movie setting](./MissionMaker-Global-Settings#movie).
 
-> [!IMPORTANT]
->  When making lapped races, put the finish line as the first checkpoint. This is because the game hides the first checkpoint until you complete one lap and treats the 2nd checkpoint as the first one.<br>When setting the finish line, make sure it is either ahead or before the starting grid to avoid bots from getting confused on spawn.
+## Notes
+
+Here are some important notes regarding checkpoint placement which may be useful to know for your mission.
+
+- When making lapped races, put the finish line as the first checkpoint. This is because the game hides the first checkpoint until you complete one lap and treats the 2nd checkpoint as the first one.
+- When setting the finish line, make sure it is either ahead or before the starting grid to avoid bots from getting confused on spawn.
+- When making time trials, consider putting an invisible checkpoint right at the beginning to get the game to compute the distance as it only start computing when you approach a checkpoint.
+- If you find bots teleporting when attempting to enter a tunnel in New York, place at least 1 checkpoint inside the tunnel using a negative yaw. `306 -> -306`
+- Some jumps may have the bots freak out.
+- Certain sections of the map the bot will see as a wall rather than a straight forward path such as a bridge in Redwood park and hollowed out trees in the West Coast.
+- The ski jump is not a valid path for bots.
+- Checkpoints can be placed in A to B missions, but will have the GPS only route to the next checkpoint rather than route ahead.
+- Some bridges may have the checkpoints go through them such as the small ones down in the swampy regions. Consider putting checkpoints before and after the bridges.
 
 ## offroadRacingLine
 ### (Default: false)
 
-Setting this to true will change the racing line to favor shortest distances even between roads, much like how a raid mission will treat it's racing line. Keeping this false will favor roads.
+There is four options regarding this setting.
+
+`false` - Has the racing line favor roads.
+`true` - Will have the racing line (and bots) pick the shortest distances between checkpoints.
+`aggressive` - Will have the racing line pick the absolute shortest distances even if it has you barrelling down a mountain the wrong way.
+`partial` - Will occasionally have the racing line suggest cutting across the road.
 
 <img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/checkpoint/racing-line.png" align="left" width="500" >
 <br clear="left"></br>
@@ -33,6 +53,41 @@ Setting this to true will change the racing line to favor shortest distances eve
 > Left side shows racing line set to false, right side shows true, notice it aims for the invisible checkpoint instead of the next checkpoint.
 
 **Example:** `<offroadRacingLine>false</offroadRacingLine>`
+
+## hideRacingLine
+### (Default: false)
+
+Setting this to true will hide the racing line and/or 3d ribbon visually, but will still have any changes made to it via `offroadRacingLine` or the settings below it apply.
+
+**Example:** `<hideRacingLine>true</hideRacingLine>`
+
+## respectWay
+### (Default: true)
+
+Setting this to false will have the GPS attempt to form a path via any road it can. Keeping this true will have the GPS respect the rules of the road such as suggesting the player to take the proper on ramp onto a highway.
+
+**Example:** `<respectWay>true</respectWay>`
+
+## useDirtRoad
+### (Default: true)
+
+Setting this to false will have the GPS prefer asphalt to get to the next checkpoint unless the only way getting to the next checkpoint is by going on a dirt road. True will have the GPS use dirt roads to find the fastest way to the next checkpoint.
+
+**Example:** `<useDirtRoad>true</useDirtRoad>`
+
+## useShortcut
+### (Default: true)
+
+Setting this to false will have the GPS ignore any road shortcuts to get to the next checkpoint unless the only way getting to the next checkpoint is by going on it. True will have the GPS use shortcuts to find the fastest way to the next checkpoint.
+
+**Example:** `<useShortcut>true</useShortcut>`
+
+## useJump
+### (Default: true)
+
+Setting this to false will have the GPS ignore any road jumps to get to the next checkpoint unless the only way getting to the next checkpoint is through them. True will have the GPS use jumps in the road to find the fastest way to the next checkpoint.
+
+**Example:** `<useJump>true</useJump>`
 
 ## unlock
 ### (Default: The next checkpoint)
