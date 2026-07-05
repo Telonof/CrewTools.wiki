@@ -62,6 +62,7 @@ First, make a \<policeCars> element, then add any of following sub-settings alon
 - \<fast>
 - \<superFast>
 - \<offroad>
+- \<roadblock> - Cars that sit alongside roadblock barriers.
 
 **Example:**
 ```xml
