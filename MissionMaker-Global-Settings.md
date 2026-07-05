@@ -339,6 +339,9 @@ With an entity, sets the weather that the mission will use.
 > [!WARNING]
 > Setting a weather will potentially make the region the mission is in look incorrect due to the override.
 
+> [!NOTE]
+> A handful of weather entities have been provided via `PRESET - weathers.txt` found within the Assets folder of this tool.
+
 **Example:** `<weather>6B32930700000000</weather>`
 
 ## minimumLevel
@@ -422,12 +425,15 @@ Then, add `<hudImage> <name of file.dds> </hudImage>` to your mission.
 ## hudInfo
 ### (Default: defaultleft)
 
-hudInfo let's you set the layout of the mission level and forced difficulty of the mission.
+hudInfo let's you set the visual layout of the mission level and forced difficulty of the mission.
 
 <img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/hud-info-veryhard.png" align="left" width="350" >
 <br clear="left"></br>
 
 > Example of `veryhard`
+
+> ![NOTE]
+> This only affects the HUD and does not alter the actual difficulty.
 
 Valid options are:
 
@@ -443,7 +449,7 @@ Valid options are:
 ### (Default: none)
 
 > [!IMPORTANT]
-> This setting applies to all **but** drag trials.<br>Takedown faction missions may not turn off the radio properly.
+> This setting applies to all **but** drag trials and monster missions.<br>Takedown faction missions may not turn off the radio properly.
 
 By setting an entity referencing music, you can have custom music playing through the mission.
 
@@ -531,6 +537,9 @@ Sets the maximum amount of time to register for time attacks and point scaling f
 ### Time Attack
 If a player takes longer than the default or set time, it will only register on the results screen whatever is set.
 
+### Stunt Race
+If a player takes longer than the default or set time, the mission will end.
+
 ### Point Missions (Race/Time Trial/etc)
 Sets the decay curve of points earned through the base time points. If player takes longer than set time, game will only award 1000 points.
 Player will lose much more points the closer they are to going over the set time.
@@ -555,7 +564,7 @@ Setting this will set the rate of traffic with a float.
 ### (Known as: Three Two One Go, Default: Either none or preset by [missionType](#missionType))
 
 > [!IMPORTANT]
-> This setting applies to all **but** takedown and escape.
+> This setting applies to all **but** takedown and escape.<br>Not every ttog will work with monster missions.
 
 Three two one go's, or what will be abbreviated as ttog's, are entities that set the cutscene you see putting the cars into position along with a countdown starting the race.
 
@@ -571,7 +580,7 @@ Three two one go's, or what will be abbreviated as ttog's, are entities that set
 ### (Default: none)
 
 > [!IMPORTANT]
-> This setting applies to all **but** time attack.
+> This setting applies to all **but** time attack and stunt race.
 
 This setting forces the player to drive a certain car for that particular mission with an entity.
 
@@ -583,3 +592,47 @@ Upgrade parts will apply to whatever car entered the mission originally.
 > A list of preset car entities are provided via `PRESET - vehicles.txt` and `PRESET - traffic vehicles.txt` found within the Assets folder of this tool.
 
 **Example:** `<loanCar>0774870700000000</loanCar>`
+
+## rewardMovie
+### (Default: Default reward movie settings)
+
+This setting has several sub-settings that allow you to customize the reward movie seen at the end of every mission.
+
+<img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/reward-movie.png" align="left" width="550" >
+<br clear="left"></br>
+
+First, make a \<rewardMovie> element like so:
+```xml
+<root>
+	<rewardMovie>
+	</rewardMovie>
+</root>
+```
+
+If you wish to set a custom position the reward movie will show, add a \<position>, \<yaw>, \<roll>, and \<pitch> element to the setting. If none are provided, it will use the position of the last checkpoint or the spawnPosition if no checkpoints are found. For more information on positional settings, read about the [movie element](.#movie).
+
+Then, add the following subsettings to customize it:
+
+- \<cutscene> (Default: 5BD86A0700000000) - Sets the finishing cutscene entity played when crossing a finishing line. If set to `none` no cutscene will play.
+
+- \<rewardView> (Default: Default reward view seen in image above) - Sets the view when xp and money is given at the end with an entity. If set to `none` the view will be of your last camera when the mission finishes.
+
+**Example:**
+```xml
+<root>
+	<rewardMovie>
+		<position>0,0,0</position>
+		<yaw>176</yaw>
+		<cutscene>none</cutscene>
+		<rewardView>none</rewardView>
+</root>
+```
+
+## damageRatio
+### (Default: 0.5 if A to B, 0.0 otherwise)
+This sets the damage multiplier each time the player hits an object. The higher the number the more damage collisions deal.
+
+> [!NOTE]
+> For non A to B missions, health will not be shown and instead is invisible. Once the health depletes to 0 the mission fails.
+
+**Example:** `<damageRatio>0.7</damageRatio>` (can go over 1)
