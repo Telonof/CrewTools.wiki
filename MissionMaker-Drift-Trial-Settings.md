@@ -25,10 +25,39 @@ Sets the amount of time in seconds a player has to select their car.
 **Example:** `<carSelectTime>0</carSelectTime>`
 
 ## disableCarSelectScreen
-### (Default: unset, false)
+### (Default: false)
 Setting this to true will turn off the car selection screen shown in the image above.
 
-> [!NOTE]
-> If manually set to false any loan car setting will be ignored.
-
 **Example:** `<disableCarSelectScreen>true</disableCarSelectScreen>`
+
+## scoring
+### (Default: Default scoring system shown below)
+
+This setting allows you to customize the scoring system for drift trials with different sub-settings.
+
+First, make a \<scoring> element as shown below:
+```xml
+<root>
+	<scoring>
+	</scoring>
+</root>	
+```
+
+Then add any of the following sub-settings to customize it:
+- \<maxMultiplier> (Default: 99) - Sets the maximum the multiplier will be allowed to go.
+- \<pointsPerSecond> (Default: 100.0) - Sets how many points are awarded during a drift each second.
+- \<multiplierWait> (Default: 0.8) - How long in seconds does it take until the multiplier is increased.
+- \<multiplierHoldTime> (Default: 1.0) - How long in seconds will the game wait after a drift ends to bank the points.
+- \<multiplierIncrease> (Default: 1.0) - How much does the multiplier increase by each multiplierWait session. (50 would make it go from x1 to x51)
+
+**Example:**
+```xml
+<root>
+	<scoring>
+		<pointsPerSecond>50</pointsPerSecond>
+		<multiplierHoldTime>0.2</multiplierHoldTime>
+		<multiplierWait>0.5</multiplierWait>
+	</scoring>
+</root>	
+```
+
