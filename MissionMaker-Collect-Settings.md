@@ -1,5 +1,8 @@
 # Collect Settings
 
+> [!IMPORTANT]
+> This is considered a police mission. As such, every setting **aside from** `policeBehavior`, `policeSpawnParams`, and `superFast` in `policeCars` can be applied from [Escape Settings](./MissionMaker-Escape-Settings).<br>Do read that page for more settings regarding police customization inside Collect missions.
+
 ## time
 ### (Default: 60.0)
 
@@ -52,3 +55,20 @@ For more information, read the [movie setting](./MissionMaker-Global-Settings#mo
 		<position>9804.056,50948.78,294.63354</position>
 	</crate>
 ```
+
+## policeStartTrigger
+### (Default: none)
+
+This setting sets an invisible trigger that when entered and exited by a player, police will show up.
+
+For information on it's parameters, see the [race example of this setting](./MissionMaker-Race-Settings#policeStartTrigger).
+
+## policeStopTrigger
+### (Default: none)
+
+This setting sets an invisible trigger that when entered and exited by a player, police will give up their chase on the player.
+
+> [!NOTE]
+> If policeStartTrigger is set, this can still remain optional if you wish the police to pursue the entire mission.
+
+For information on it's parameters, see the [race example of this setting](./MissionMaker-Race-Settings#policeStopTrigger).
