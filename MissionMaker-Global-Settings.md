@@ -52,6 +52,8 @@ Valid options are:
 - takedown
 - drift_trial
 - drag_trial
+- monster
+- stunt_race
 
 **Example:** `<missionType>race</missionType>`
 
