@@ -1,7 +1,7 @@
 # Race Settings
 
 > [!IMPORTANT]
-> This is considered a police mission. As such, every setting **aside from** `policeBehavior` and `superFast` in `policeCars` can be applied from [Escape Settings](./MissionMaker-Escape-Settings).<br>Do read that page for more settings regarding police customization inside race missions.
+> This is considered a police mission. As such, every setting **aside from** `policeBehavior`, `policeSpawnParams`, and `superFast` in `policeCars` can be applied from [Escape Settings](./MissionMaker-Escape-Settings).<br>Do read that page for more settings regarding police customization inside race missions.
 
 ## instantStart
 ### (Default: false)
@@ -38,9 +38,12 @@ Setting this above 1 lets the player finish in positions other than 1st. 3 will 
 **Example:** `<finishIn>2</finishIn>`
 
 ## catchupArchetype
-### (Default: Stays behind you for long periods, standard catchup parameters)
+### (Default: Attempts to stay in front of you for long durations.)
 
 Using an entity, sets the behavior regarding bot's catchup mechanic.
+
+> [!NOTE]
+> A handful of catchup entities are provided via `PRESET - catchups.txt` found within the Assets folder of this tool.
 
 **Example:** `<catchupArchetype>50B3940700000000</catchupArchetype>`
 
@@ -172,12 +175,16 @@ This references an entity tied to how the bot will behave such as max speed, ski
 ### catchupValue
 #### (Default: 1.0)
 
-Unknown, it relates to catchupArchetype but information is hard to document with this setting and changes show very little to no difference.
+Determines the bot's internal performance rating. High numbers will have the bot nerfed whereas low to negative numbers will give the bot a performance buff. 
+
+The lowest value found in-game is -1500, used on certain test police missions. The maximum usage found is on mission Whiteout with a bot set to a nerf of 1250.
+
+There is an upper and lower bound depending on each bot so there may be no difference after certain thresholds.
 
 **Example:**
 ```xml
 <bot>
-	<catchupValue>0.2</catchupValue>
+	<catchupValue>1200</catchupValue>
 </bot>
 ```
 
