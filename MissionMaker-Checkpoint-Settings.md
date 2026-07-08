@@ -42,10 +42,10 @@ Here are some important notes regarding checkpoint placement which may be useful
 
 There is four options regarding this setting.
 
-`false` - Has the racing line favor roads.
-`true` - Will have the racing line (and bots) pick the shortest distances between checkpoints.
-`aggressive` - Will have the racing line pick the absolute shortest distances even if it has you barrelling down a mountain the wrong way.
-`partial` - Will occasionally have the racing line suggest cutting across the road.
+- `false` - Has the racing line favor roads.
+- `true` - Will have the racing line (and bots) pick the shortest distances between checkpoints.
+- `aggressive` - Will have the racing line pick the absolute shortest distances even if it has you barrelling down a mountain the wrong way.
+- `partial` - Will occasionally have the racing line suggest cutting across the road.
 
 <img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/checkpoint/racing-line.png" align="left" width="500" >
 <br clear="left"></br>
