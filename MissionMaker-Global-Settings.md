@@ -436,7 +436,7 @@ hudInfo let's you set the visual layout of the mission level and forced difficul
 
 > Example of `veryhard`
 
-> ![NOTE]
+> [!NOTE]
 > This only affects the HUD and does not alter the actual difficulty.
 
 Valid options are:
