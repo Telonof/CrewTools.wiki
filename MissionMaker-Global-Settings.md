@@ -65,12 +65,14 @@ Valid options are:
 
 - story
 
-- chained_story (the only difference between this and story is the icon on the map.)
+- chained_story (The only difference between this and story is the icon on the map.)
 
 <img src="https://github.com/Telonof/CrewTools/blob/main/static/images/github-wiki/mission-maker/global/chained_story.png" align="left" width="90" >
 <br clear="left"></br>
 
 - faction
+
+- fake_faction (Behaves exactly like a story mission with a faction icon on the map.)
 
 - cau (calling all units)
 
