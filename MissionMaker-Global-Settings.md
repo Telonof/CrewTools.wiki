@@ -415,7 +415,7 @@ Sets an optional image beside the description.
 <br clear="left"></br>
 
 To have this setup, convert a 1:1 image into a DXT5 DDS image and name it anything (example uses logo.dds).
-> Tested resolutions are 128x128, 256x256. Most likely can support other resolutions so long as the image has a ratio of 1:1.
+> Tested resolutions are 128x128, 256x256. Stick with resolutions that are in the power of two such as 128x128, 512x512, etc.
 
 Once converted into a DDS image, place it inside the root of your mission folder (do not place it into sub-folders).
 
