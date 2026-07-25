@@ -629,6 +629,7 @@ Then, add the following subsettings to customize it:
 		<yaw>176</yaw>
 		<cutscene>none</cutscene>
 		<rewardView>none</rewardView>
+	</rewardMovie>
 </root>
 ```
 
