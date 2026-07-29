@@ -15,6 +15,9 @@ Sets the amount of time a player has to finish the mission in seconds.
 
 Setting this to true will visually show the health bar and fail the mission if the player hits 0.
 
+> [!NOTE]
+> To set custom damage, read on the [damageRatio](./MissionMaker-Global-Settings#damageratio) setting.
+
 **Example:** `<health>true</health>`
 
 ## policeStartTrigger
