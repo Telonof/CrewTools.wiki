@@ -24,6 +24,15 @@ Sets the amount of seconds given after each checkpoint clear.
 
 **Example:** `<timePerCheckpoint>5</timePerCheckpoint>`
 
+## lappedDistanceCalculation
+### (Default: false)
+
+When set to true, the distance calculation at the top left corner of the screen will be more accurate when doing laps on closed circuit tracks.
+
+It is recommended to keep it false when not on lapped tracks as the distance may be inaccurate.
+
+**Example:** `<lappedDistanceCalculation>true</lappedDistanceCalculation>`
+
 ## policeStartTrigger
 ### (Default: none)
 
