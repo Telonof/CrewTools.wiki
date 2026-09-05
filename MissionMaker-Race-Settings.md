@@ -37,6 +37,13 @@ Setting this above 1 lets the player finish in positions other than 1st. 3 will 
 
 **Example:** `<finishIn>2</finishIn>`
 
+## disablePedestrian
+### (Default: false)
+
+Setting this to true will disable pedestrians usually found on sidewalks.
+
+**Example:** `<disablePedestrian>true</disablePedestrian>`
+
 ## catchupArchetype
 ### (Default: Attempts to stay in front of you for long durations.)
 
