@@ -1,5 +1,18 @@
 # Escape Settings
 
+## carPassenger
+### (Default: none)
+
+> [!IMPORTANT]
+> This setting **only** applies to Escape missions, not missions that include police like Race.
+
+Lets you set any prop entity as a passenger in the car.
+
+> [!NOTE]
+> For examples of valid props, head into `PRESET - props.txt` found inside the Assets folder of this tool which contains a handful of props, including passenger NPC's.
+
+**Example:** `<carPassenger>36AA8D0700000000</carPassenger>`
+
 ## stars
 ### (Default: 1)
 
