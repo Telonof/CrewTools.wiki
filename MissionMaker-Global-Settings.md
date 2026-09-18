@@ -619,6 +619,8 @@ Then, add the following subsettings to customize it:
 
 - \<cutscene> (Default: 5BD86A0700000000) - Sets the finishing cutscene entity played when crossing a finishing line. If set to `none` no cutscene will play.
 
+- \<keepMultiplayerWait> (Default: false) - Setting this to true means when the cutscene entity is changed, you have the option to keep the multiplayer wait animation that plays right after, rather than defaulting to being removed.
+
 - \<rewardView> (Default: Default reward view seen in image above) - Sets the view when xp and money is given at the end with an entity. If set to `none` the view will be of your last camera when the mission finishes.
 
 **Example:**
@@ -629,6 +631,7 @@ Then, add the following subsettings to customize it:
 		<yaw>176</yaw>
 		<cutscene>none</cutscene>
 		<rewardView>none</rewardView>
+		<keepMultiplayerWait>false</keepMultiplayerWait>
 	</rewardMovie>
 </root>
 ```
