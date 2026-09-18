@@ -20,6 +20,16 @@ Setting this to true will visually show the health bar and fail the mission if t
 
 **Example:** `<health>true</health>`
 
+## carPassenger
+### (Default: none)
+
+Lets you set any prop entity as a passenger in the car.
+
+> [!NOTE]
+> For examples of valid props, head into `PRESET - props.txt` found inside the Assets folder of this tool which contains a handful of props, including passenger NPC's.
+
+**Example:** `<carPassenger>36AA8D0700000000</carPassenger>`
+
 ## policeStartTrigger
 ### (Default: none)
 
