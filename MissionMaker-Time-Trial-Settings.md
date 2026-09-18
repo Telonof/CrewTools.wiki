@@ -24,6 +24,16 @@ Sets the amount of seconds given after each checkpoint clear.
 
 **Example:** `<timePerCheckpoint>5</timePerCheckpoint>`
 
+## carPassenger
+### (Default: none)
+
+Lets you set any prop entity as a passenger in the car.
+
+> [!NOTE]
+> For examples of valid props, head into `PRESET - props.txt` found inside the Assets folder of this tool which contains a handful of props, including passenger NPC's.
+
+**Example:** `<carPassenger>36AA8D0700000000</carPassenger>`
+
 ## lappedDistanceCalculation
 ### (Default: false)
 
