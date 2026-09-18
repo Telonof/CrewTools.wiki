@@ -24,6 +24,13 @@ Using an entity, sets the behavior regarding bot's catchup mechanic.
 
 **Example:** `<catchupArchetype>50B3940700000000</catchupArchetype>`
 
+## forceAsphaltForBot
+### (Default: false)
+
+Setting this to true will have the bot treat dirt and icy roads as regular asphalt which could help it keep pace.
+
+**Example:** `<forceAsphaltForBot>false</forceAsphaltForBot>`
+
 ## botInfo
 ### (No default)
 
