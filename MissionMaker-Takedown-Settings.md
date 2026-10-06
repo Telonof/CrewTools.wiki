@@ -56,7 +56,9 @@ This references an entity tied to a vehicle and is the car the bot will drive.
 
 > [!IMPORTANT]
 > Some cars may travel at traffic speeds due to the car having not been equipped with AI data.
-AI data is possible to equip, but is far more complicated and beyond the scope of this wiki.
+AI data is possible to equip, but is far more complicated and beyond the scope of this wiki.<br>
+To see the list of cars in the base game with ai data, check `INFO - ai data.txt` inside the Assets folder of this tool.<br>
+To expand the roster of vehicles bots can drive, consider installing the [Bots-a-Plenty](https://modworkshop.net/mod/59385) mod by crewm8.
 
 **Example:**
 ```xml
