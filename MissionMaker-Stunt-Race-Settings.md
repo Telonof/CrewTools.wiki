@@ -59,7 +59,7 @@ For each checkpoint, the mission can decide what the time should be set as. An e
 			<position>0,0,0</position>
 			<!--Set the timer to 20 seconds once this checkpoint is cleared-->
 			<setTime>20</setTime>
-		<checkpoint>
-	<checkpoints>
+		</checkpoint>
+	</checkpoints>
 </root>
 ```
